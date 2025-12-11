@@ -215,3 +215,47 @@ Guidelines for contributing to ResQ-Net development.
 For issues or questions, contact the development team.
 # Final_ResQ
 # Final_ResQ
+
+
+# ResQ-Net Environment Configuration
+# NVIDIA Cloud API Setup (uses meta/llama-3.2-11b-vision-instruct)
+
+# NVIDIA API Configuration
+OLLAMA_BASE_URL=https://integrate.api.nvidia.com/v1
+OLLAMA_API_KEY=your-nvidia-api-key-here
+OLLAMA_USE_AUTH=true
+
+# LLM Settings
+LLM_MODEL=meta/llama-3.2-11b-vision-instruct
+
+# LLM Parameters
+OLLM_TIMEOUT=300
+TEMPERATURE=0.3
+MAX_TOKENS=2048
+TOP_P=0.95
+
+# Agent Settings
+MAX_AGENT_ITERATIONS=20
+AGENT_TIMEOUT=120
+ENABLE_AGENT_MEMORY=true
+MEMORY_MAX_SIZE=100
+
+# Processing Settings
+VIDEO_MAX_WIDTH=1280
+VIDEO_MAX_HEIGHT=720
+VIDEO_SAMPLE_RATE=2
+SIGNAL_SAMPLE_RATE=16000
+
+# Storage Settings
+DATA_DIR=~/.resq-net/data
+CACHE_DIR=~/.resq-net/cache
+LOGS_DIR=~/.resq-net/logs
+
+# Performance Settings
+BATCH_SIZE=4
+NUM_WORKERS=4
+MAX_MEMORY_GB=8.0
+
+# Streamlit Settings
+STREAMLIT_THEME=dark
+STREAMLIT_MAX_UPLOAD_SIZE=200
