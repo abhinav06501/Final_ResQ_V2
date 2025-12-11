@@ -1,0 +1,11 @@
+# macOS-specific overrides
+performance:
+  num_workers: 2
+  max_memory_gb: 6.0
+  batch_size: 2
+  
+agent:
+  timeout: 150
+
+llm:
+  temperature: 0.35  # Slightly higher for better creativity on M-series chips

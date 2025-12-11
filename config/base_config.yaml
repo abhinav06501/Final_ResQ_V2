@@ -1,0 +1,37 @@
+# Base configuration for ResQ-Net
+app:
+  name: ResQ-Net
+  version: 0.1.0
+  debug: false
+
+llm:
+  model: "llama:3.2-vision"
+  provider: ollama
+  ollama_base_url: "http://localhost:11434"
+  temperature: 0.3
+  max_tokens: 2048
+  timeout: 300
+
+agent:
+  max_iterations: 20
+  timeout: 120
+  enable_memory: true
+  memory_max_size: 100
+
+processing:
+  video_max_width: 1280
+  video_max_height: 720
+  video_sample_rate: 2
+  signal_sample_rate: 16000
+  batch_size: 4
+
+storage:
+  data_dir: "~/.resq-net/data"
+  cache_dir: "~/.resq-net/cache"
+  logs_dir: "~/.resq-net/logs"
+
+performance:
+  num_workers: 4
+  max_memory_gb: 8.0
+  batch_processing: true
+  optimize_battery: true
